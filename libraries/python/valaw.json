@@ -1,0 +1,22 @@
+{
+  "owner": "Jet612",
+  "repo": "valaw",
+  "description": "Async, typed Python wrapper for the official VALORANT API, including console endpoints and RSO helpers.",
+  "language": "Python",
+  "links": [{
+    "name": "Documentation",
+    "url": "https://valaw.madebyjet.dev/"
+  }, {
+    "name": "GitHub",
+    "url": "https://github.com/Jet612/valaw"
+  }, {
+    "name": "PyPi",
+    "url": "https://pypi.org/project/valaw/"
+  }],
+  "metadata": {},
+  "tags": [
+    "asyncio",
+    "val",
+    "rso"
+  ]
+}
