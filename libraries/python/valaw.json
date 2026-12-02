@@ -1,7 +1,7 @@
 {
   "owner": "Jet612",
   "repo": "valaw",
-  "description": "Async, typed Python wrapper for the official VALORANT API, including console endpoints and RSO helpers.",
+  "description": "Async, typed Python wrapper for the official VALORANT API, with built-in rate limiting, console endpoints, and RSO helpers.",
   "language": "Python",
   "links": [{
     "name": "Documentation",
@@ -15,6 +15,7 @@
   }],
   "metadata": {},
   "tags": [
+    "rate-limiting",
     "asyncio",
     "val",
     "rso"
